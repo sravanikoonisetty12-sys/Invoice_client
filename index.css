@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:inter,sans-serif;
+}
+
+body{
+    display:flex;
+    background:#d08720
+}
+
+.sidebar{
+    width:270px;
+    background:#121212;
+    color:rgb(239,237,247);
+    min-height:100vh;
+}
+
+.logo{
+    font-size:34px;
+    font-weight:bold;
+    padding:30px 20px;
+    border-bottom:1px solid#e09b9b;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:20px;
+}
+
+.avatar{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#e8822a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li a{
+    display:flex;
+    gap:12px;
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+    transition:.3s;
+}
+
+.menu li:hover a,
+.menu li.active a{
+    background:#23366f;
+}
+
+.logout{
+    padding:20px;
+    margin-top:250px;
+}
+
+.main-content{
+    flex:1;
+    padding:45px;
+}
+
+.main-content h1{
+    font-size:50px;
+}
+
+.subtitle{
+    margin-top:10px;
+    color:#ede6e6;
+}
+
+.invoice-card{
+    background:white;
+    margin-top:30px;
+    padding:25px;
+    border-radius:15px;
+}
+
+.top-bar{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.top-bar input{
+    flex:1;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.top-bar select{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.new-btn{
+    background:#2d5cff;
+    color:white;
+    border:none;
+    padding:14px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:18px;
+    text-align:left;
+    border-bottom:1px solid #eee;
+}
+
+.status{
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+.paid{
+    background:#dff5e5;
+    color:green;
+}
+
+.draft{
+    background:#e7e7ff;
+    color:blue;
+}
+
+.overdue{
+    background:#ffe0e0;
+    color:red;
+}
+
+.due{
+    background:#fff2d8;
+    color:#b76b00;
+}
+
+.action-btn{
+    padding:8px 12px;
+    border:1px solid #ddd;
+    background:white;
+    border-radius:6px;
+    cursor:pointer;
+}
